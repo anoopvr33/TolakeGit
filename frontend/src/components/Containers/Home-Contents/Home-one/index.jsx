@@ -19,10 +19,12 @@ const HomeOne = () => {
   const supportsWebGL = (() => {
     try {
       const canvas = document.createElement("canvas");
-      return (
-        !!window.WebGLRenderingContext &&
-        (canvas.getContext("webgl") || canvas.getContext("experimental-webgl"))
-      );
+      const gl =
+        canvas.getContext("webgl") || canvas.getContext("experimental-webgl");
+      if (!gl) return false;
+
+      // Check floating texture support
+      return !!gl.getExtension("OES_texture_float");
     } catch (e) {
       return false;
     }
