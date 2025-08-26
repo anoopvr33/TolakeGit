@@ -1,0 +1,7 @@
+.custom-text {
+  width: 250px;
+  height: 100px;
+  border: 1px solid gainsboro;
+  resize: none;
+  padding: 10px;
+}

@@ -1,0 +1,51 @@
+.hamburger-1 {
+  width: 30px;
+  /* margin: auto; */
+  margin-top: 10px;
+  height: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  /* justify-content: space-between; */
+  cursor: pointer;
+  transition: 0.3s;
+  pointer-events: all;
+  /* background-color: aliceblue; */
+  /* z-index: 5; */
+}
+
+.hamburger-1 span {
+  /* width: 10%; */
+  display: block;
+  height: 3px;
+  background: #ffffff;
+  border-radius: 2px;
+  transition: 0.3s ease-in-out;
+  /* z-index: 5; */
+}
+.hamburger-1 span:nth-child(2) {
+  width: 80%;
+}
+
+.hamburger-1.open {
+  /* z-index: 1; */
+  transform: rotate(180deg);
+  transition: 0.3s;
+}
+.hamburger-1.open span:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+}
+
+.hamburger-1.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger-1.open span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+@media screen and (min-width: 820px) {
+  .hamburger-1 {
+    display: none;
+  }
+}

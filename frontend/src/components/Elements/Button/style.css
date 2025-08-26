@@ -1,0 +1,11 @@
+.custom-btn {
+  background-color: #f7f7f7;
+  padding: 20px 10px;
+  border: none;
+  border-radius: 10px;
+  width: 250px;
+  font-weight: 700;
+  font-family: "Tenor Sans", sans-serif;
+
+  /* font-family: "WeezerFont", sans-serif; */
+}
