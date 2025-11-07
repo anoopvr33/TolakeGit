@@ -291,11 +291,11 @@ export const HBDeluxMain = {
     "/Alleppey, India.jpeg",
     "/DSC_9565.jpg",
   ],
-  head: "Delux Houseboat",
+  head: "Deluxe Houseboat",
   price: "₹6,000 - ₹9,000",
   priceDetails: "Night(approx, depends on season & occupancy)",
   features:
-    "Basic but comfortable interiors. Usually has a fan (not air-conditioned or only partial AC) AC may operate only during night (9 PM to 6 AM). simple furnishing and basic amenities. Standard bathroom with hot water (limited supply). Good for budget-conscious travelers, best for budget travelers, short stays, or off-season trips.",
+    "Basic but comfortable interiors. Usually has a fan (not air-conditioned or only partial AC). AC may operate only during night (9 PM to 6 AM). Simple furnishing and basic amenities. Standard bathroom with hot water (limited supply). Good for budget-conscious travelers, best for budget travelers, short stays, or off-season trips.",
 };
 export const HBDelux = [
   {
@@ -345,7 +345,7 @@ export const HBPremiumMain = {
   price: "₹10,000 - ₹15,000",
   priceDetails: "Night(approx, depends on season & occupancy)",
   features:
-    "Full-time air conditioning (in rooms). Better interiors and furnishing than Deluxe. More spacious rooms and modern bathrooms. Well-maintained and often newer boats enhanced dining experience with better food options, some include onboard entertainment best for travelers looking for comfort without high-end luxury pricing.",
+    "Full-time air conditioning (in rooms). Better interiors and furnishing than Deluxe. More spacious rooms and modern bathrooms. Well-maintained and often newer boats. Enhanced dining experience with better food options. Some include onboard entertainment. Best for travelers looking for comfort without high-end luxury pricing.",
 };
 export const HBPremium = [
   {
@@ -395,7 +395,7 @@ export const HBLuxuryMain = {
   price: " ₹18,000 - ₹35,000+",
   priceDetails: "Night(approx, depends on season & occupancy)",
   features:
-    "Full-time centralized or split AC High-end, modern decor and premium furniture Larger rooms with premium bedding Stylish, clean bathrooms with all modern fittings Fine dining experience with multiple cuisines Often includes a private deck, personalized service, WiFi, TV, etc. May have a living room, bar, or even jacuzzi in high-end versions Best for Honeymoons, special occasions, or travelers seeking luxury",
+    "Full-time centralized or split AC. High-end modern decor and premium furniture. Larger rooms with premium bedding style, clean bathrooms with all modern fittings. Fine dining experience with multiple cuisines. Often includes a private deck, personalized service, WiFi, TV, etc. May have a living room, bar, or even jacuzzi in high-end versions. Best for Honeymoons, special occasions, or travelers seeking luxury.",
 };
 export const HBLuxury = [
   {
@@ -455,7 +455,7 @@ export const HBTogetherMain = {
   features: "",
   head: "Houseboat For GetTogether",
   priceDetails:
-    "Ideal for intimate gatherings, this offers personalized decor and dining in a serene, comfortable backwater setting. Great for larger groups. They offer houseboats tailored for birthdays, reunions, anniversaries, and more, providing music, dance setups, and complete party ambiance",
+    "Ideal for intimate gatherings. This offers personalized decor and dining in a serene, comfortable backwater setting. Great for larger groups. They offer houseboats tailored for birthdays, reunions, anniversaries, and more, providing music, dance setups, and complete party ambiance.",
 };
 export const HBGetTogether = [
   {
@@ -468,7 +468,7 @@ export const HBFunctionsMain = {
   features: "",
   head: "Houseboat For BirthDays and Other Functions",
   priceDetails: [
-    "This is a luxurious 1-day/1-night package starting around ₹27,000 (discounted from ₹30,000) for up to 6 guests. Highlights include themed décor, personalized cake, gourmet multi-cuisine buffet, live music or DJ, karaoke, candlelight dinner, and more. Set sail in serene backwaters with custom decor, music, elaborate lunch, and personalized touches like balloons and cakes. Perfect for turning a birthday into a magical floating party",
+    "This is a luxurious 1-day/1-night package starting around ₹27,000 (discounted from ₹30,000) for up to 6 guests. Highlights include themed decor, personalized cake, gourmet multi-cuisine buffet, live music or DJ, karaoke, candlelight dinner, and more. Set sail in serene backwaters with custom decor, music, elaborate lunch, and personalized touches like balloons and cakes. Perfect for turning a birthday into a magical floating party.",
   ],
 };
 export const HBFunctions = [
@@ -515,7 +515,7 @@ export const HBFamilyMain = {
   features: "",
   head: "Houseboat For Family Gathering",
   priceDetails:
-    "Ideal for intimate gatherings, this offers personalized decor and dining in a serene, comfortable backwater setting.Great for larger groups. They offer houseboats tailored for birthdays, reunions, anniversaries, and more, providing music, dance setups, and complete party ambiance.",
+    "Ideal for intimate gatherings. This offers personalized decor and dining in a serene, comfortable backwater setting.Great for larger groups. They offer houseboats tailored for birthdays, reunions, anniversaries, and more, providing music, dance setups, and complete party ambiance.",
 };
 export const HBFamily = [
   {
@@ -531,7 +531,7 @@ export const HBSeminarMain = {
   features: "",
   head: "Houseboat For Seminars and Meetings",
   priceDetails:
-    "Ideal for intimate gatherings, this offers personalized decor and dining in a serene, comfortable backwater setting.Great for larger groups. They offer houseboats tailored for birthdays, reunions, anniversaries, and more, providing music, dance setups, and complete party ambiance.",
+    "Ideal for intimate gatherings. This offers personalized decor and dining in a serene, comfortable backwater setting.Great for larger groups. They offer houseboats tailored for birthdays, reunions, anniversaries, and more, providing music, dance setups, and complete party ambiance.",
 };
 export const HBSeminar = [
   {
