@@ -1,0 +1,94 @@
+.home-3 {
+  display: flex;
+  flex-direction: column;
+  background-color: aqua;
+  position: relative;
+  /* gap: 0px; */
+}
+.home-3-1 {
+  width: 100%;
+  height: 80vh;
+  background-image: url("/vecteezy_boat-in-a-river_17025216.jpeg");
+  background-position: center;
+  background-size: cover;
+  /* padding: 10px; */
+}
+.home-3-1 img {
+  width: 100%;
+  height: 100%;
+}
+.home-3-2 {
+  background-color: rgba(0, 0, 0, 0.619);
+  display: flex;
+  /* flex-wrap: wrap; */
+
+  justify-content: center;
+  /* flex-direction: column; */
+  width: 100%;
+  gap: 25px;
+  padding: 40px;
+  color: white;
+  position: absolute;
+  bottom: 0px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.home-3-2 h2 {
+  width: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+  font-size: 105%;
+  font-weight: 600;
+  /* background-color: aliceblue; */
+}
+.home-3-2 span {
+  font-size: 85%;
+  font-weight: 200;
+  text-align: center;
+}
+.home-3-3 {
+  width: 100%;
+  padding: 40px;
+  color: white;
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.home-3-3 h1 {
+  font-size: 40px;
+}
+.home-3-3 span {
+  font-size: 60px;
+  color: rgb(0, 0, 0);
+}
+@media screen and (min-width: 764px) {
+  .home-3-2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10%;
+  }
+  .home-3-2 h2 {
+    font-size: 30px;
+  }
+  .home-3-3 h1 {
+    font-size: 70px;
+  }
+  .home-3-3 span {
+    font-size: 100px;
+  }
+  .home-3-1 {
+    height: 90vh;
+  }
+  .home-3-2 span {
+    font-size: 20px;
+  }
+  .home-3-2 h2 {
+    width: 150px;
+    padding: 10px 0px;
+    /* background-color: antiquewhite; */
+  }
+}

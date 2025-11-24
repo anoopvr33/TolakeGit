@@ -1,0 +1,113 @@
+.contact-1 {
+  width: 100%;
+  padding-top: 180px;
+  display: grid;
+  padding-bottom: 50px;
+  place-items: center;
+  gap: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  /* background-color: #67548; */
+  background-image: url("/pexels-oktay-koseoglu-42034955-30688870.jpg");
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  z-index: 0;
+}
+.contact-1::before {
+  content: "";
+  background-color: #00000076;
+  backdrop-filter: blur(3px);
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: -1;
+}
+.contact-1 img {
+  width: 80px;
+  padding: 10px;
+  /* border: 2px solid red; */
+  /* color: aqua; */
+  border-radius: 20px;
+  background-color: rgb(237, 237, 237);
+}
+.contact-1 .fa-handshake-angle {
+  color: gray;
+}
+.contact-1-2 {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px 0px;
+  /* background-color: rgb(193, 193, 193); */
+}
+.contact-1 h1 {
+  /* font-size: 50px; */
+  /* font-weight: 300; */
+}
+.contact-1 .contact-1-3 {
+  width: 100%;
+  padding: 20px 10px;
+  display: grid;
+  place-items: center;
+  /* background-color: #c69c6d; */
+}
+.contact-1 .contact-1-3 p {
+  width: 90%;
+  padding: 5px;
+  color: white;
+  display: flex;
+  align-items: start;
+  gap: 5px;
+}
+.contact-1 .contact-1-3 i {
+  color: rgb(66, 120, 212);
+  background-color: white;
+  padding: 2px;
+  border-radius: 2px;
+}
+.contact-1 span {
+  width: 300px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  flex-shrink: 0;
+  background-color: rgb(244, 244, 244);
+  /* border: 2px solid rgb(198, 156, 109); */
+  border-radius: 10px;
+}
+.contact-1-2 h2 {
+  padding: 10px 0px;
+  font-weight: 500;
+}
+.contact-1-2 i {
+  font-size: 35px;
+  color: rgb(118, 75, 50);
+}
+.contact-1-2 a {
+  color: #c69c6d;
+  font-size: 18px;
+}
+.contact-1-2 a:hover {
+  color: #91724e;
+}
+@media screen and (min-width: 760px) {
+  .contact-1-2 {
+    width: 60%;
+    gap: 20px;
+  }
+  .contact-1 .contact-1-3 p {
+    width: 80%;
+  }
+  .contact-1-2 span {
+    margin-top: 10px;
+  }
+  iframe {
+    width: 80%;
+  }
+}

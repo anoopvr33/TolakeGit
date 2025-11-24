@@ -1,0 +1,54 @@
+.hbd-2 {
+  padding: 50px 10px 20px 10px;
+  /* background-image: url("/pexels-stijn-dijkstra-1306815-29988899.jpg"); */
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  z-index: 0;
+  /* background-color: rgba(0, 0, 0, 0.575); */
+}
+.hbd-2-1 {
+  padding: 10px 0px 15px 0px;
+}
+.hbd-2-1 li {
+  list-style: disc;
+  font-size: 20px;
+  /* font-style: italic; */
+  text-decoration: underline;
+  padding: 10px 0px;
+}
+.hbd-2-1 h2 {
+  font-size: 25px;
+  color: rgb(198, 156, 109);
+  font-weight: 500;
+}
+.hbd-2-1 span {
+  font-weight: bold;
+}
+.hbd-2-1 div {
+  padding: 5px 0px;
+}
+.hbd-2-1 ol {
+  padding: 10px 10px 20px 25px;
+  color: rgb(255, 255, 255);
+  /* font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; */
+  /* background-color: antiquewhite; */
+}
+.hbd-2-1 p {
+  padding: 10px 5px;
+  font-size: 18px;
+  line-height: 25px;
+  color: rgb(206, 206, 206);
+}
+@media screen and (min-width: 1250px) {
+  .hbd-2 {
+    width: 90%;
+    margin: auto;
+    padding: 50px 50px;
+    display: flex;
+  }
+  .hbd-2-2 {
+    width: 50%;
+    margin: auto;
+  }
+}
